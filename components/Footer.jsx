@@ -1,0 +1,11 @@
+import Link from "next/link";
+import Image from "next/image";
+export default function Footer() {
+  return <footer className="border-t border-slate-200 bg-white dark:border-white/10 dark:bg-[#080b18]">
+    <div className="container-wide grid gap-10 py-14 md:grid-cols-3">
+      <div><Link href="/" className="relative block h-[100px] w-full max-w-[300px] overflow-hidden rounded-lg" aria-label="Appvora Solutions home"><Image src="/appvora-logo-light.png" alt="Appvora Solutions — Build, Innovate, Grow" fill sizes="300px" className="object-cover object-center dark:hidden" /><Image src="/appvora-logo-dark-transparent.png" alt="Appvora Solutions — Build, Innovate, Grow" fill sizes="300px" className="hidden object-cover object-center dark:block" /></Link><p className="mt-4 max-w-sm text-sm leading-7 text-slate-600 dark:text-slate-400">Mobile games, interactive experiences, and software solutions built with care for the people who use them.</p><p className="mt-4 text-xs leading-6 text-slate-500 dark:text-slate-500">Planned corporate entity: APPVORA SOLUTIONS (SMC-PRIVATE) LIMITED</p></div>
+      <div><h2 className="text-sm font-bold uppercase tracking-widest">Explore</h2><div className="mt-4 grid grid-cols-2 gap-3 text-sm text-slate-600 dark:text-slate-400">{[["Home","/"],["Games","/games"],["About","/about"],["Contact","/contact"],["Privacy Policy","/privacy-policy"],["Terms","/terms"]].map(([name,href]) => <Link className="hover:text-cyan-600 dark:hover:text-cyan-300" href={href} key={href}>{name}</Link>)}</div></div>
+      <div><h2 className="text-sm font-bold uppercase tracking-widest">Get in touch</h2><p className="mt-4 text-sm text-slate-600 dark:text-slate-400">Have a project or a question? Let’s talk.</p><a className="mt-3 inline-block break-all text-sm font-semibold text-cyan-700 hover:underline dark:text-cyan-300" href="mailto:appvorasolutions@gmail.com">appvorasolutions@gmail.com</a></div>
+    </div><div className="container-wide flex flex-col gap-2 border-t border-slate-200 py-5 text-xs text-slate-500 sm:flex-row sm:justify-between dark:border-white/10"><p>© {new Date().getFullYear()} Appvora Solutions. All rights reserved.</p><p>Made for players. Built for what’s next.</p></div>
+  </footer>;
+}

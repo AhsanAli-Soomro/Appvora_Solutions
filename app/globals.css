@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { @apply bg-slate-50 text-slate-900 antialiased dark:bg-[#080b18] dark:text-slate-100; }
+::selection { @apply bg-cyan-400/40; }
+.container-wide { @apply mx-auto max-w-7xl px-5 sm:px-8 lg:px-10; }
+.surface { @apply border border-slate-200 bg-white dark:border-white/10 dark:bg-white/[0.035]; }
+.eyebrow { @apply text-xs font-bold uppercase tracking-[0.25em] text-cyan-600 dark:text-cyan-300; }
+.gradient-text { @apply bg-gradient-to-r from-cyan-500 via-indigo-500 to-violet-500 bg-clip-text text-transparent dark:from-cyan-300 dark:via-indigo-300 dark:to-violet-300; }
+.button-primary { @apply inline-flex items-center justify-center rounded-xl bg-cyan-500 px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-500/20 transition hover:-translate-y-0.5 hover:bg-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400; }
+.button-secondary { @apply inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white/70 px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:-translate-y-0.5 hover:border-cyan-500/60 hover:text-cyan-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400 dark:border-white/20 dark:bg-white/5 dark:text-white dark:hover:text-cyan-300; }
+.page-glow { background: radial-gradient(circle at 70% 15%, rgba(34,211,238,.12), transparent 35%), radial-gradient(circle at 25% 55%, rgba(99,102,241,.10), transparent 34%); }
+.art-grid { background-image: linear-gradient(rgba(125,145,180,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(125,145,180,.10) 1px, transparent 1px); background-size: 28px 28px; }

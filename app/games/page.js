@@ -1,0 +1,4 @@
+import GameCard from "@/components/GameCard";
+import { games } from "@/data/games";
+export const metadata = { title: "Games", description: "Explore games and interactive projects from Appvora Solutions." };
+export default function GamesPage() { return <section className="page-glow min-h-[70vh]"><div className="container-wide py-20 sm:py-24"><p className="eyebrow">Games & interactive work</p><h1 className="mt-3 text-5xl font-black tracking-tight sm:text-6xl">Built to be <span className="gradient-text">experienced.</span></h1><p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300">Discover Arrow Out on Google Play and take a look at our upcoming 3D FPS project.</p><div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">{games.map((game) => <GameCard key={game.slug} game={game} />)}</div></div></section>; }
